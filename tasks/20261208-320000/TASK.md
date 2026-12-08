@@ -4,5 +4,5 @@
 - PRIORITY: 90
 - TAGS: release
 
-Tag after venue v0.2.0 and ledger v0.1.0 are tagged and the dependencies
+Tag after venue v0.3.0 and ledger v0.1.0 are tagged and the dependencies
 move to the tags.
