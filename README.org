@@ -1,14 +1,9 @@
 #+OPTIONS: ^:nil
 
-recon: compares a ledger with a complete venue snapshot. Positions must
-match exactly; Cash and Unsettled per asset within a tolerance from
-config, exactly when none is set. A side that lacks a key is zero. One
-mismatch is Suspect, a mismatch held for N snapshots in a row is Broken,
-and the first match after it is Cleared. A venue fill gap is Broken at
-once and clears on the first snapshot with every other key Clean. Average
-price is reported beside each matching position, never a break. A snapshot
-whose id is not above the last one is Stale. recon never writes the
-ledger, has no policy, no I/O, no clock and no logging.
+recon: Reconciles a ledger with a venue snapshot.
+
+Positions exact, cash within tolerance; Suspect, Broken, Cleared, Stale.
+Never writes the ledger.
 
 Architectures: x86_64, arm64.
 
